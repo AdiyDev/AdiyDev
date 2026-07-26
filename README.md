@@ -1,4 +1,4 @@
-👋  Hi everybody, my name is <b>Arkadiy</b>, I'm Frontend Developer <br/>
+👋  Hi everybody, my name is <b>Arkadiy</b>, I'm Frontend Engineer <br/>
 
 - Product development from zero and successful startup launches
 - Optimization and refactoring of high-load systems
