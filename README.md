@@ -4,7 +4,7 @@
 - Optimization and refactoring of high-load systems
 - Product development from small startup teams to large enterprise teams.
 
-Areas: Fintech / Infrastructure & SaaS / E-commerce
+Areas: Fintech / Infrastructure & SaaS / E-commerce / AI
 
 ### Contacts
 
